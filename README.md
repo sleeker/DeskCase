@@ -2,7 +2,9 @@
 
 Custom sit-stand PC-in-desk build combining the showcase internal PC chassis and tempered glass top of the **Lian Li DK-02** with the motorized height adjustability, integrated cable management, and quality-of-life ecosystem of the **Secretlab MAGNUS Pro**.
 
-Fabricated using a **V1 Engineering LowRider v4 CNC**, sheet wood/hardwood, aluminum, steel, and harvested structural parts from a gutted donor ATX case.
+Fabricated using the shop hardware documented in the [`workshop/`](workshop/) submodule: a **V1 Engineering LowRider v4 CNC (`1200 × 2400 mm` full-sheet capacity)** and a **Bambu Lab A1 (`256 × 256 × 256 mm` FDM 3D printer)**, across sheet wood/hardwood, aluminum, steel, 3D-printed brackets/cable guides, and harvested structural parts from a gutted donor ATX case.
+
+> **Cloning Note**: Clone with `--recurse-submodules` (or run `git submodule update --init --recursive`) so `workshop/` is populated.
 
 ---
 
@@ -11,6 +13,9 @@ Fabricated using a **V1 Engineering LowRider v4 CNC**, sheet wood/hardwood, alum
 ```text
 DeskCase/
 ├── AGENTS.md          # AI collaborator rules for CAD, injest, and flat wiki workflows
+├── .agents/           # Antigravity rules (workshop-constraints.md) & skills (deskcase-workflow, workshop-cad)
+├── workshop/          # Git submodule: machine specs (LowRider v4, Bambu Lab A1) & shared scad-libs/
+├── scripts/           # Helper scripts (export-cad.sh for batch DXF/STL generation)
 ├── injest/            # Raw inbox: drop links, datasheets, sketches, photos, and rough ideas here
 │   └── processed/     # Archived raw inputs after knowledge is synthesized into wiki/
 ├── scad/              # Parametric OpenSCAD 3D models, assemblies, and 2D CNC projections

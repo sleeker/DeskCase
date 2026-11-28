@@ -2,10 +2,14 @@
 
 You are collaborating on **DeskCase**: a custom motorized sit-stand PC-in-desk inspired by the **Lian Li DK-02** (internal PC chassis + tempered glass top) and the **Secretlab MAGNUS Pro** (sit-stand height adjustability + rear full-width hinged cable trough + clean column power routing + magnetic/modular QoL features).
 
-## Fabrication Context
+## Fabrication Context (`workshop/` Submodule)
 
-- **Primary CNC**: **V1 Engineering LowRider v4 CNC** (large-format sheet routing of plywood/hardwood/MDF templates and light aluminum plate milling).
-- **Materials**: Wood (plywood/hardwood), aluminum sheet/extrusion/angle, steel brackets, tempered glass top, and **salvaged parts from a gutted donor ATX case** (motherboard tray + rear I/O + PCIe slot assembly, PSU bracket, front I/O, power/reset switches).
+Always check [`workshop/`](workshop/) before sizing parts, choosing fasteners, or writing OpenSCAD code (treat `workshop/` as read-only reference context unless explicitly asked to update shop specs):
+
+- **Primary CNC**: **V1 Engineering LowRider v4 CNC** — **`1200 × 2400 mm`** full-sheet working envelope (`1170 × 2370 mm` net nested area with `15 mm` edge margin, `~80 mm` Z; see [`workshop/machines/lowrider-v4-cnc.md`](workshop/machines/lowrider-v4-cnc.md)). Handles full-width single-piece desk panels up to `2400 mm` wide without lengthwise splices, plus light `2–3 mm` aluminum plate milling.
+- **3D Printer**: **Bambu Lab A1** — **`256 × 256 × 256 mm`** FDM build volume (`0.4 mm` nozzle, PLA/PETG/TPU; see [`workshop/machines/bambu-lab-a1.md`](workshop/machines/bambu-lab-a1.md)). Ideal for custom cable routing clips, magnetic MAGNUS-style cable anchors, fan/radiator shrouds, pass-through grommets, alignment jigs, and bezel housings.
+- **Shared OpenSCAD Libraries**: Import [`workshop/scad-libs/workshop.scad`](workshop/scad-libs/workshop.scad) (included automatically via `scad/config.scad`), [`workshop/scad-libs/fasteners.scad`](workshop/scad-libs/fasteners.scad) (metric bolts, counterbores, hex traps, heat-set insert bosses), and [`workshop/materials/reference-tolerances.md`](workshop/materials/reference-tolerances.md).
+- **Materials**: Wood (plywood/hardwood), aluminum sheet/extrusion/angle, steel brackets, PETG/PLA/TPU 3D prints, tempered glass top, and **salvaged parts from a gutted donor ATX case** (motherboard tray + rear I/O + PCIe slot assembly, PSU bracket, front I/O, power/reset switches).
 - **Undecided Parameters**: Exact desk width/depth and off-the-shelf motorized standing desk leg frame are still being researched. Keep designs **parametric** so nothing has to be redrawn from scratch when dimensions lock in.
 
 ---

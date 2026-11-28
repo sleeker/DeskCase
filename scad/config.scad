@@ -4,6 +4,8 @@
 // placeholders until desk footprint, leg frame, and donor parts are finalized.
 // ============================================================================
 
+include <../workshop/scad-libs/workshop.scad>
+
 $fn = 48;
 
 // --- Overall Desk Footprint [TBD] ---

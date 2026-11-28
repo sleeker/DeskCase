@@ -32,6 +32,7 @@ front_tub_bot_z = top_z - tub_front_ext_height;
 module rear_tub_bottom_panel_2d() {
     panel_w = desk_width - 2 * wood_panel_thickness;
     panel_d = tray_split_y - step_y;
+    assert_fits_lowrider_v4([panel_w, panel_d, wood_panel_thickness], "rear_tub_bottom_panel");
     difference() {
         square([panel_w, panel_d], center = true);
         // Dual 360mm (3x120mm) filtered bottom intake/radiator cutouts in outer clear bays

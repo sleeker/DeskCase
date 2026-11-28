@@ -10,6 +10,7 @@ Parametric 3D CAD models and 2D CNC cut-sheet projections for **DeskCase**.
   - `Y`: Front user edge (`-`) to Rear wall edge (`+`) (centered at `Y = 0`)
   - `Z`: Floor (`0` in full-desk assembly) upward (`+`)
 - **Libraries Available**:
+  - `workshop/scad-libs/` (`../workshop/scad-libs/workshop.scad`, `fasteners.scad`, `cnc_helpers.scad` — shared machine envelopes, fit assertions, metric bolts, and heat-set insert bosses)
   - `MCAD` (`/usr/share/openscad/libraries/MCAD`)
   - `BOSL2` (`~/.local/share/OpenSCAD/libraries/BOSL2` — `include <BOSL2/std.scad>`)
 

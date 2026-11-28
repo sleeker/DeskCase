@@ -2,7 +2,7 @@
 title: LowRider v4 CNC Fabrication Guide
 category: cnc
 status: researching
-updated: 2026-11-27
+updated: 2026-11-28
 tags:
   - deskcase
   - cnc
@@ -11,7 +11,7 @@ tags:
 
 # LowRider v4 CNC Fabrication Guide
 
-Having a **V1 Engineering LowRider v4 CNC** unlocks full-desk-scale precision joinery across plywood, hardwood, acrylic, and sheet aluminum without needing table-saw sled gymnastics.
+Having a **V1 Engineering LowRider v4 CNC** configured for **`1200 × 2400 mm` full sheets** (`1170 × 2370 mm` net nested area with `15 mm` perimeter margin, `~80 mm` Z; full specs in `workshop/machines/lowrider-v4-cnc.md`) unlocks full-desk-scale single-piece joinery across plywood, hardwood, acrylic, and sheet aluminum—paired with the **Bambu Lab A1 (`256 × 256 × 256 mm`)** (`workshop/machines/bambu-lab-a1.md`) for 3D-printed drilling/routing jigs, cable grommets, and fan shrouds.
 
 ## Design-for-CNC Rules Used in `scad/`
 
