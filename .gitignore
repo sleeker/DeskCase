@@ -1,0 +1,25 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Obsidian ephemeral workspace state (keep shared vault settings if any)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/*/data.json
+.obsidian/cache
+wiki/.obsidian/workspace.json
+wiki/.obsidian/workspace-mobile.json
+wiki/.obsidian/cache
+
+# OpenSCAD backups & temporary preview renders
+*.scad~
+*.bak
+scad/renders/
+
+# Python virtual environments & caches
+.venv/
+__pycache__/
+*.pyc
